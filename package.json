@@ -1,0 +1,30 @@
+{
+  "name": "beelinejs",
+  "version": "0.0.1",
+  "description": "A small, data-driven JavaScript framework for building pages from reusable components",
+  "keywords": [
+    "framework",
+    "ui",
+    "components",
+    "data-binding",
+    "frontend",
+    "spa"
+  ],
+  "type": "module",
+  "main": "./dist/Beeline.js",
+  "module": "./dist/Beeline.js",
+  "unpkg": "./dist/Beeline.min.js",
+  "jsdelivr": "./dist/Beeline.min.js",
+  "exports": {
+    ".": "./dist/Beeline.js",
+    "./min": "./dist/Beeline.min.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/Beeline.js",
+    "dist/Beeline.min.js",
+    "dist/Beeline.min.js.map"
+  ],
+  "author": "Yaron Shamir",
+  "license": "ISC"
+}
